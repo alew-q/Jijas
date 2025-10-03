@@ -123,7 +123,7 @@ model_name = st.sidebar.selectbox("Modelo a usar", list(models.keys()))
 model = models[model_name]
 
 st.title("⚽ Predicción LaLiga - Probabilidades W/D/L")
-st.caption("Entrenado con estadísticas históricas a nivel equipo (Kaggle).")
+st.caption("Entrenado con estadísticas históricas a nivel equipo.")
 
 col1, col2 = st.columns(2)
 home_disp = col1.selectbox("Equipo local", display_names, index=0)
